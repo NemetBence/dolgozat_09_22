@@ -1,0 +1,11 @@
+git init
+git add .
+git commit -m "Dolgozat projekt feltöltése"
+git remote add origin https://github.com/NemetBence/dolgozat_09_22.git
+git branch -M main
+git push origin main
+
+3. feladat:
+-
+Központosított reponál minden hozzájáruló egy, a felhőben levő projektet szerkeszti, elosztottnál viszont mindenki lemásolhatja az egész repot a saját eszközére és abban dolgozhat.
+Public, private és internall

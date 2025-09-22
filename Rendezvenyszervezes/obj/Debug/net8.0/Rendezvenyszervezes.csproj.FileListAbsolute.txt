@@ -1,0 +1,14 @@
+C:\Users\nemetbence\source\repos\Rendezvenyszervezes\Rendezvenyszervezes\bin\Debug\net8.0\Rendezvenyszervezes.exe
+C:\Users\nemetbence\source\repos\Rendezvenyszervezes\Rendezvenyszervezes\bin\Debug\net8.0\Rendezvenyszervezes.deps.json
+C:\Users\nemetbence\source\repos\Rendezvenyszervezes\Rendezvenyszervezes\bin\Debug\net8.0\Rendezvenyszervezes.runtimeconfig.json
+C:\Users\nemetbence\source\repos\Rendezvenyszervezes\Rendezvenyszervezes\bin\Debug\net8.0\Rendezvenyszervezes.dll
+C:\Users\nemetbence\source\repos\Rendezvenyszervezes\Rendezvenyszervezes\bin\Debug\net8.0\Rendezvenyszervezes.pdb
+C:\Users\nemetbence\source\repos\Rendezvenyszervezes\Rendezvenyszervezes\obj\Debug\net8.0\Rendezvenyszervezes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nemetbence\source\repos\Rendezvenyszervezes\Rendezvenyszervezes\obj\Debug\net8.0\Rendezvenyszervezes.AssemblyInfoInputs.cache
+C:\Users\nemetbence\source\repos\Rendezvenyszervezes\Rendezvenyszervezes\obj\Debug\net8.0\Rendezvenyszervezes.AssemblyInfo.cs
+C:\Users\nemetbence\source\repos\Rendezvenyszervezes\Rendezvenyszervezes\obj\Debug\net8.0\Rendezvenyszervezes.csproj.CoreCompileInputs.cache
+C:\Users\nemetbence\source\repos\Rendezvenyszervezes\Rendezvenyszervezes\obj\Debug\net8.0\Rendezvenyszervezes.dll
+C:\Users\nemetbence\source\repos\Rendezvenyszervezes\Rendezvenyszervezes\obj\Debug\net8.0\refint\Rendezvenyszervezes.dll
+C:\Users\nemetbence\source\repos\Rendezvenyszervezes\Rendezvenyszervezes\obj\Debug\net8.0\Rendezvenyszervezes.pdb
+C:\Users\nemetbence\source\repos\Rendezvenyszervezes\Rendezvenyszervezes\obj\Debug\net8.0\Rendezvenyszervezes.genruntimeconfig.cache
+C:\Users\nemetbence\source\repos\Rendezvenyszervezes\Rendezvenyszervezes\obj\Debug\net8.0\ref\Rendezvenyszervezes.dll
